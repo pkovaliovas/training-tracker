@@ -1,0 +1,6 @@
+Training Tracker · Exercise references
+
+Selected Open Exercise Illustrations WebP assets are provided under CC0-1.0, commit 2786aefa4b36a08faeca8114e0d1eb0af3ef6732.
+Source: https://github.com/hitmanrepo/open-exercise-illustrations/tree/2786aefa4b36a08faeca8114e0d1eb0af3ef6732
+Other exercise references and the Bench-supported split squat illustration limitation are described in NOTICE-MANNEQUIN.txt.
+CATALOG-REFERENCES.json records the included variants, ordered frames, hashes and sources. These illustrations are packaged as application visual references, not as a separate source dataset.

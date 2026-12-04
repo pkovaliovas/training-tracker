@@ -1,0 +1,45 @@
+Training Tracker Freeware Licence 1.0
+Copyright (c) 2026 pkovaliovas. All rights reserved except as granted below.
+
+1. Scope
+This licence covers the creator-owned parts of Training Tracker 1.0.0,
+distributed as TrainingTracker-1.0.0-win-x64.zip. Verify the official
+download against the SHA256SUMS.txt supplied with the GitHub release.
+It also permits copying the accompanying creator-owned release documentation
+and screenshots to describe or share this release with attribution.
+
+2. Free use
+You may install and use this version without payment for personal purposes
+and for internal use within a business or other organisation. No Universal
+Master purchase or account is required. You may make backup copies.
+This grant for this version has no fixed expiry. It does not promise future
+updates, future versions, hosting or support.
+
+3. Sharing
+You may redistribute the complete, unchanged release free of charge if you
+retain this licence, the documentation and all third-party notices. Do not
+charge for the application, rebrand it, imply endorsement or present a
+modified application as the official release. Other distribution or sale of
+the creator-owned application requires the copyright holder's permission.
+
+4. Source and third-party rights
+No open-source licence is granted for the creator-owned application code.
+Rights to modify or redistribute that code are reserved except where
+applicable law provides otherwise. Third-party software, data and artwork
+remain subject to their own licences and notices; this licence does not
+restrict rights they grant. It grants no standalone licence to redistribute
+third-party exercise artwork as a separate image collection. See CREDITS.md
+and Docs/Third-party notices.md in the application release.
+
+5. Your data
+You retain rights to your own training records and pictures. This licence
+grants the creator no rights to those records or pictures.
+
+6. Warranty and liability
+The software is provided as is, without warranties to the extent permitted
+by applicable law. Exercise references are not individual coaching or a
+guarantee of safe technique. You are responsible for your training decisions
+and complete data-folder backups. To the extent permitted by applicable law,
+the copyright holder is not liable for loss arising from use of the software.
+Nothing here excludes rights or liabilities that applicable law does not
+allow to be excluded.

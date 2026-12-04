@@ -1,0 +1,12 @@
+Training Tracker · Exercise illustration references
+
+Illustrations are visual references, not individual exercise instructions or professionally certified coaching.
+
+Illustration limitation — Bench-supported split squat (starter:053): the planted front foot changes position relative to the bench between poses, and the far dumbbell is hard to see in the lowered pose.
+
+Open Exercise Illustrations — https://github.com/hitmanrepo/open-exercise-illustrations — CC0 1.0. Source for selected references and project adaptations.
+CharacterCreator — https://github.com/kblood/CharacterCreator — CC0 graphics (MakeHuman-derived body, garments, morph data). Controlled renders; no upstream GPL program code included.
+Desk Break — https://github.com/shlomorsh/desk-break — MIT, Shlomy Reshef. Motion/pose source for controlled renders. Retained licence: LICENSE-Desk-Break.txt.
+Other artwork: creator-supplied references, project-produced illustrations and local adaptations. The package does not grant a standalone licence to redistribute third-party artwork as a separate collection.
+Exercise data attribution: RepDB (https://repdb.co/). No RepDB image bytes are supplied.
+CATALOG-REFERENCES.json identifies the included variants, images and source information.
